@@ -31,9 +31,3 @@ Koden er delt op i pakker, så de forskellige dele af programmet har hvert sit a
 - `service` indeholder reglerne for lageret og udstyr.
 - `storage` står for at gemme og indlæse data.
 - `ui` indeholder menuen, som brugeren arbejder med.
-
-Programmet startes fra `dk.novaforge.Main`.
-
-## Afgrænsning
-
-Dette er en prototype med en tekstbaseret menu. Lagerets indhold gemmes lokalt i en tekstfil. Udvidelse af lagerplads er endnu ikke koblet til en valuta eller et belønningssystem, og udstyr i hænderne gemmes ikke, når programmet lukkes. Der er heller ikke lavet automatiserede JUnit-tests eller en grafisk brugerflade i denne version.
