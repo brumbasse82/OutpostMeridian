@@ -1,0 +1,15 @@
+# Maven
+target/
+*.class
+
+# IntelliJ IDEA
+.idea/
+*.iml
+out/
+
+# Runtime data
+data/inventory.txt
+
+# OS/editor files
+.DS_Store
+Thumbs.db
